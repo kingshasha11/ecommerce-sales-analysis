@@ -40,7 +40,7 @@ Principales étapes :
 
 ---
 
-## 🔎 Analyse exploratoire des données (EDA)
+##  Analyse exploratoire des données (EDA)
 
 Les analyses réalisées :
 
@@ -69,7 +69,7 @@ Principales visualisations :
 
 ---
 
-## 💡 Insights principaux
+## Insights principaux
 
 L’analyse met en évidence plusieurs tendances :
 
@@ -94,10 +94,8 @@ https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 
 
 
-## 👤 Auteur
+## Auteur
 
-Louis Mvemba
+Louis-David Mvemba
 
 Étudiant ingénieur en Data et IA
-
-GitHub : https://github.com/kingshasha11
